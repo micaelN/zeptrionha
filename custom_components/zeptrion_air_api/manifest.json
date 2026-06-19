@@ -1,0 +1,9 @@
+{
+  "domain": "zeptrion_air_api",
+  "name": "Zeptrion Air API",
+  "version": "0.1",
+  "documentation": "https://github.com/swissglider/zeptrionAirApi",
+  "requirements": ["zeroconf"],
+  "dependencies": [],
+  "codeowners": []
+}
