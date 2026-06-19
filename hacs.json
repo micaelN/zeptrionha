@@ -1,0 +1,9 @@
+{
+  "name": "Zeptrion Air API",
+  "content_in_root": false,
+  "homeassistant": "0.110.0",
+  "country": "EN",
+  "domestic": true,
+  "zip_release": false,
+  "filename": null
+}

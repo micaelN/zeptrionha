@@ -1,3 +1,33 @@
+# Zeptrion Air API — Home Assistant custom integration repository
+
+This repository contains the original `zeptrion_air_api` Python package and
+a Home Assistant custom integration wrapper under
+`custom_components/zeptrion_air_api`.
+
+Quick install (manual):
+
+1. Copy the `custom_components/zeptrion_air_api` folder into Home Assistant's
+   `config/custom_components/` directory.
+2. Install integration requirements in your Home Assistant environment:
+
+```bash
+pip install -r custom_components/zeptrion_air_api/requirements.txt
+```
+
+3. Restart Home Assistant.
+
+HACS (recommended):
+
+- This repository contains `hacs.json` to allow adding it to HACS as a custom
+  repository (Community Store). In HACS, choose "Custom repositories" and add
+  this repository URL with category "Integration".
+
+Notes:
+
+- The integration exposes smart buttons as binary sensors and light channels
+  as switches. It fires `zeptrion_air_api_new_panel` events on device discovery.
+- For production readiness consider adding a `config_flow`, translations, and
+  more robust entity unique IDs.
 ## Zeptrion Air
 
 This are the Classes to use the Zeptrion Air Lights etc. Zeptrion Air is
